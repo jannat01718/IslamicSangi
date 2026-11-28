@@ -25,7 +25,7 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("release")
+            if (!System.getenv("KEYSTORE_PASSWORD").isNullOrBlank()) signingConfig = signingConfigs.getByName("release")
         }
     }
 
