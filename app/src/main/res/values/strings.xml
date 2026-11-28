@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ইসলামিক সঙ্গী</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_quran">কুরআন</string>
+    <string name="nav_prayer">নামাজ</string>
+    <string name="nav_bookmarks">বুকমার্ক</string>
+    <string name="nav_profile">প্রোফাইল</string>
+    <string name="next_prayer">পরবর্তী নামাজ</string>
+    <string name="time_left">বাকি সময়</string>
+    <string name="search_hint">সূরা, আয়াত, পারা বা শব্দ খুঁজুন</string>
+    <string name="chip_surah">সূরা</string>
+    <string name="chip_ayah">আয়াত</string>
+    <string name="chip_para">পারা</string>
+    <string name="chip_word">শব্দ</string>
+    <string name="last_read">শেষ পড়া</string>
+    <string name="quick_access">দ্রুত অ্যাক্সেস</string>
+    <string name="tile_quran">কুরআন</string>
+    <string name="tile_prayer">নামাজের সময়</string>
+    <string name="tile_qibla">কিবলা</string>
+    <string name="tile_adhan">আযান</string>
+    <string name="tile_mosque">মসজিদ</string>
+    <string name="tile_dua">দোয়া</string>
+    <string name="tile_tasbeeh">তাসবিহ</string>
+    <string name="tile_settings">সেটিংস</string>
+    <string name="tile_audio">কুরআন অডিও</string>
+    <string name="tile_names">৯৯ নাম</string>
+    <string name="tile_hijri">হিজরি ক্যালেন্ডার</string>
+    <string name="tile_zakat">যাকাত</string>
+    <string name="player_title">পবিত্র কুরআন তিলাওয়াত</string>
+    <string name="title_prayer">নামাজের সময়</string>
+    <string name="pp_location">লোকেশন</string>
+    <string name="pp_method">পদ্ধতি</string>
+    <string name="pp_adhan">আযান</string>
+    <string name="pp_iqama_title">ইকামত (দেরি বদলাতে ট্যাপ করুন)</string>
+    <string name="cd_notifications">নোটিফিকেশন</string>
+    <string name="cd_settings">সেটিংস</string>
+    <!-- Settings screen -->
+    <string name="title_settings">সেটিংস</string>
+    <string name="st_version">সংস্করণ ১.০.০</string>
+    <string name="st_group_prayer">নামাজ</string>
+    <string name="st_group_display">ডিসপ্লে</string>
+    <string name="st_group_more">আরও অপশন</string>
+    <string name="st_location">লোকেশন</string>
+    <string name="st_location_sub">শহর ও জিপিএস লোকেশন</string>
+    <string name="st_method">নামাজের সময়ের পদ্ধতি</string>
+    <string name="st_method_sub">হিসাব পদ্ধতি</string>
+    <string name="st_asr">আসরের হিসাব</string>
+    <string name="st_asr_sub">স্ট্যান্ডার্ড বা হানাফি ছায়ার দৈর্ঘ্য</string>
+    <string name="st_adhan">আযান অ্যালার্ট</string>
+    <string name="st_adhan_sub">আযান ও নামাজের রিমাইন্ডার</string>
+    <string name="st_appearance">অ্যাপিয়ারেন্স</string>
+    <string name="st_appearance_sub">লাইট, ডার্ক বা ডিভাইস অনুযায়ী</string>
+    <string name="st_size">ফন্টের আকার</string>
+    <string name="st_size_sub">পাঠের লেখার আকার</string>
+    <string name="st_privacy">গোপনীয়তা ও নিরাপত্তা</string>
+    <string name="st_privacy_sub">আপনার তথ্য কীভাবে সংরক্ষিত হয়</string>
+    <string name="st_share">অ্যাপ শেয়ার করুন</string>
+    <string name="st_share_sub">অন্যদের কাছে অ্যাপের লিংক পাঠান</string>
+    <string name="toast_finding_location">আপনার অবস্থান খোঁজা হচ্ছে…</string>
+    <string name="toast_location_updated">আপনার অবস্থান অনুযায়ী নামাযের সময় হালনাগাদ হয়েছে</string>
+    <string name="toast_location_denied">অবস্থানের অনুমতি দেওয়া হয়নি। ফোনের সেটিংসে লোকেশন অ্যাক্সেসের অনুমতি দিন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="toast_tz_mismatch">সতর্কতা: ডিভাইসের টাইমজোন এই লোকেশনের সাথে মেলে না, ওয়াক্তের সময় ভুল দেখাতে পারে</string>
+    <string name="share_chooser">অ্যাপ শেয়ার করুন</string>
+    <string name="share_text">ইসলামিক সঙ্গী: https://play.google.com/store/apps/details?id=com.islamic.sangi</string>
+    <!-- Adhan page -->
+    <string name="title_adhan">আযান</string>
+    <string name="ad_banner_title">আযান — নামাজের আহ্বান</string>
+    <string name="ad_banner_sub">নামাজের অ্যালার্ট, সাউন্ড ও রিমাইন্ডার</string>
+    <string name="ad_warn_title">নোটিফিকেশন বন্ধ</string>
+    <string name="ad_warn_blocked">নোটিফিকেশন বন্ধ করা আছে। নামাজের অ্যালার্ট পেতে ফোনের সেটিংসে এই অ্যাপের জন্য অনুমতি দিন।</string>
+    <string name="ad_group_notifications">নামাজের নোটিফিকেশন</string>
+    <string name="ad_group_each">প্রতি নামাজের অ্যালার্ট</string>
+    <string name="ad_enable">আযান চালু করুন</string>
+    <string name="ad_enable_sub">অ্যাপ খোলা থাকলে অ্যালার্ট দেবে ও সাউন্ড বাজাবে</string>
+    <string name="ad_sound">নোটিফিকেশন সাউন্ড</string>
+    <string name="ad_sound_sub">সাউন্ড বেছে শুনে দেখুন</string>
+    <string name="ad_remind">নামাজের সময়ের রিমাইন্ডার</string>
+    <string name="ad_remind_sub">প্রতি নামাজের আগে মনে করিয়ে দিন</string>
+    <string name="ad_lead">রিমাইন্ডারের সময়</string>
+    <string name="ad_lead_sub">কত আগে রিমাইন্ডার আসবে</string>
+    <string name="ad_vibrate">ভাইব্রেশন</string>
+    <string name="ad_vibrate_sub">নোটিফিকেশনের সাথে ভাইব্রেট করুন</string>
+    <string name="ad_vibrate_unsupported">এই ডিভাইসে সমর্থিত নয়</string>
+    <string name="ad_test">টেস্ট অ্যালার্ট</string>
+    <string name="ad_test_sub">নোটিফিকেশন, সাউন্ড ও ভাইব্রেশন পরীক্ষা করুন</string>
+    <string name="ad_adhan_on">আযান চালু</string>
+    <string name="ad_off">বন্ধ</string>
+    <string name="ad_sunrise">সূর্যোদয়</string>
+    <string name="ad_sunrise_sub">ফজরের সময় শেষ</string>
+    <string name="ad_lock_adhan">আগে আযান চালু করুন</string>
+    <string name="ad_lock_remind">আগে নামাযের সময়ের রিমাইন্ডার চালু করুন</string>
+    <string name="ad_lock_vibrate">এই ডিভাইসে ভাইব্রেশন সমর্থিত নয়</string>
+    <string name="ad_warn_exact_title">সঠিক সময়ের অ্যালার্ট বন্ধ</string>
+    <string name="ad_warn_exact">আযান ঠিক সময়ে বাজাতে ‘অ্যালার্ম ও রিমাইন্ডার’ অনুমতি দিন। এখানে ট্যাপ করুন।</string>
+    <string name="ad_perm_denied">নোটিফিকেশনের অনুমতি দেওয়া হয়নি</string>
+    <string name="ad_perm_blocked">ফোনের সেটিংসে নোটিফিকেশন বন্ধ করা আছে</string>
+    <!-- Adhan: Stop bar + test sound toast -->
+    <string name="ad_stop">আযান থামান</string>
+    <string name="ad_playing_toast">আযান চলছে — থামাতে আযান পেজে ‘আযান থামান’ চাপুন</string>
+    <!-- Quran (#quran) -->
+    <string name="title_quran">কুরআন</string>
+    <string name="qr_hero_title">কুরআনে খুঁজুন</string>
+    <string name="qr_hero_sub">বাংলা অনুবাদসহ যেকোনো আয়াত, রেফারেন্স, অফলাইনে।</string>
+    <string name="qr_search_hint">সূরা, আয়াত, পারা বা শব্দ খুঁজুন</string>
+    <string name="qr_tab_surah">সূরা</string>
+    <string name="qr_tab_juz">জুজ / পারা</string>
+    <string name="qr_tab_bm">বুকমার্ক</string>
+    <string name="qr_tab_word">শব্দ</string>
+    <string name="qr_empty_match">আপনার খোঁজার সাথে কিছু মেলেনি।</string>
+    <string name="qr_empty_bm">এখনও কোনো আয়াত সংরক্ষিত নেই। কোনো সূরা খুলে আয়াতের বুকমার্ক আইকনে চাপ দিন।</string>
+    <string name="qr_note">বাংলা অনুবাদসহ পূর্ণ কুরআন অফলাইনে পাওয়া যায়।</string>
+    <!-- Notifications inbox (#notifications) -->
+    <string name="title_notifications">নোটিফিকেশন</string>
+    <string name="nt_empty">কোনো নতুন নোটিফিকেশন নেই</string>
+    <string name="nt_empty_sub">নামাজের অ্যালার্ট এখানে দেখা যাবে</string>
+    <string name="nt_clear">সব মুছুন</string>
+    <!-- Notification Sound (#adhansound) -->
+    <string name="title_adhansound">নোটিফিকেশন সাউন্ড</string>
+    <string name="snd_hint">সাউন্ড বেছে নিতে ও শুনে দেখতে ট্যাপ করুন।</string>
+    <string name="snd_default">মৃদু ঘণ্টা</string>
+    <string name="snd_default_sub">চারটি মৃদু সুর</string>
+    <string name="snd_bell">ঘণ্টা</string>
+    <string name="snd_bell_sub">একটি দীর্ঘ ঘণ্টার সুর</string>
+    <string name="snd_custom">আমার আযানের ফাইল</string>
+    <string name="snd_custom_sub">অডিও ফাইল বাছতে ট্যাপ করুন</string>
+    <string name="snd_saved_file">সংরক্ষিত অডিও ফাইল</string>
+    <string name="snd_silent">নীরব</string>
+    <string name="snd_silent_sub">শুধু নোটিফিকেশন, সাউন্ড নেই</string>
+    <string name="snd_pick">অডিও ফাইল বাছুন…</string>
+    <string name="snd_pick_sub">এই ডিভাইস থেকে MP3, M4A বা WAV, সর্বোচ্চ ১৫ MB</string>
+    <string name="snd_too_big">১৫ এমবি-র চেয়ে ছোট ফাইল বেছে নিন</string>
+    <string name="snd_not_audio">অনুগ্রহ করে একটি অডিও ফাইল বেছে নিন</string>
+    <string name="snd_save_failed">এই ডিভাইসে ফাইলটি সংরক্ষণ করা যায়নি</string>
+
+    <!-- Quran reader (#quranread) -->
+    <string name="title_quranread">সূরা পড়া</string>
+    <string name="rd_prev">‹ আগের</string>
+    <string name="rd_all">সব সূরা</string>
+    <string name="rd_back_search">← সার্চে ফিরুন</string>
+    <string name="rd_next">পরের ›</string>
+    <string name="rd_mark">এখানে শেষ পড়া চিহ্নিত করুন</string>
+    <string name="rd_tafsir">তাফসীর</string>
+    <string name="rd_bookmark">বুকমার্ক</string>
+    <string name="rd_marked">শেষ পড়া চিহ্নিত হয়েছে</string>
+    <string name="rd_bm_added">বুকমার্ক যুক্ত হয়েছে</string>
+    <string name="rd_bm_removed">বুকমার্ক সরানো হয়েছে</string>
+    <string name="rd_tf_head">সংক্ষিপ্ত তাফসীর</string>
+    <string name="rd_tf_loading">লোড হচ্ছে…</string>
+    <string name="rd_tf_failed">তাফসীর লোড করা যায়নি।</string>
+    <!-- Quran Audio (#audio) -->
+    <string name="title_audio">কুরআন অডিও</string>
+    <string name="aq_select_reciter">ক্বারী নির্বাচন করুন</string>
+    <string name="aq_surah_list">সূরার তালিকা</string>
+    <string name="aq_see_all">সব দেখুন</string>
+    <string name="aq_show_less">কম দেখুন</string>
+    <string name="cd_aq_play">চালান</string>
+    <string name="cd_aq_pause">থামান</string>
+    <string name="cd_aq_open_file">অডিও ফাইল খুলুন</string>
+    <string name="aq_now_playing">চলছে</string>
+    <string name="aq_cant_play">চালানো যাচ্ছে না</string>
+    <string name="aq_selected">নির্বাচিত সূরা</string>
+    <string name="cd_aq_prev">আগের সূরা</string>
+    <string name="cd_aq_next">পরের সূরা</string>
+    <string name="cd_aq_repeat">রিপিট</string>
+    <string name="cd_aq_seek">সময় বদলান</string>
+    <!-- Bookmarks (#bookmarks) -->
+    <string name="title_bookmarks">বুকমার্ক</string>
+    <string name="bm_banner_title">সংরক্ষিত আয়াত ও পাঠ</string>
+    <string name="bm_banner_sub">আপনার বুকমার্ক করা সব কিছু এক জায়গায়</string>
+    <string name="bm_count">%1$sটি বুকমার্ক</string>
+    <string name="bm_newest">নতুন আগে</string>
+    <string name="bm_oldest">পুরনো আগে</string>
+    <string name="bm_clear">সব মুছুন</string>
+    <string name="bm_row_sub">কুরআন পড়ার বুকমার্ক</string>
+    <string name="bm_row_sub_dua">সংরক্ষিত দোয়া</string>
+    <string name="bm_empty">এখনও কোনো বুকমার্ক নেই। এখানে সংরক্ষণ করতে কোনো আয়াত বা দোয়ার বুকমার্ক আইকনে চাপ দিন।</string>
+    <string name="bm_browse">কুরআন দেখুন</string>
+    <string name="bm_removed">বুকমার্ক সরানো হয়েছে</string>
+    <string name="bm_all_removed">সব বুকমার্ক সরানো হয়েছে</string>
+    <string name="bm_undo">ফিরিয়ে আনুন</string>
+    <string name="cd_bm_remove">বুকমার্ক সরান</string>
+    <string name="rd_back_bm">← বুকমার্কে ফিরুন</string>
+    <!-- 99 Names (#names) -->
+    <string name="title_names">আসমাউল হুসনা</string>
+    <string name="nm_banner_title">আল্লাহর ৯৯ নাম</string>
+    <string name="nm_banner_sub">الأسماء الحسنى · শেখা হয়ে গেলে নামে ট্যাপ করুন</string>
+    <string name="nm_search_hint">নাম বা অর্থ খুঁজুন…</string>
+    <string name="nm_search_cd">নাম খুঁজুন</string>
+    <string name="nm_all">সব</string>
+    <string name="nm_learned">শেখা</string>
+    <string name="nm_left">বাকি</string>
+    <string name="nm_reset">রিসেট</string>
+    <string name="nm_confirm">নিশ্চিত?</string>
+    <string name="nm_no_match">কিছু পাওয়া যায়নি।</string>
+    <string name="nm_undo">আনডু</string>
+    <!-- Hijri calendar (#hijri) -->
+    <string name="title_hijri">হিজরি ক্যালেন্ডার</string>
+    <string name="hj_note">হিসাব করা (উম্মুল কুরা)। স্থানীয় চাঁদ দেখার সাথে একদিনের পার্থক্য হতে পারে।</string>
+    <string name="hj_minus">−১ দিন</string>
+    <string name="hj_default">ডিফল্ট</string>
+    <string name="hj_plus">+১ দিন</string>
+    <string name="hj_maghrib">মাগরিবে নতুন দিন</string>
+    <string name="hj_upcoming">আসন্ন ইসলামিক দিবস</string>
+    <string name="hj_today">আজ</string>
+    <string name="hj_days">দিন</string>
+
+    <!-- Qibla page (#qibla) -->
+    <string name="title_qibla">কিবলা</string>
+    <string name="qb_calibrate">ক্যালিব্রেট</string>
+    <string name="qb_label_qibla">কিবলা</string>
+    <string name="qb_lat">অক্ষাংশ</string>
+    <string name="qb_lon">দ্রাঘিমাংশ</string>
+    <string name="qb_accuracy">নির্ভুলতা</string>
+    <string name="qb_sensor_label">সেন্সর</string>
+    <string name="qb_dir_current">বর্তমান দিক</string>
+    <string name="qb_guide_idle">লোকেশন চালু করুন</string>
+    <string name="qb_guide_bearing">কিবলা %1$s°</string>
+    <string name="qb_guide_aligned">কিবলা পাওয়া গেছে</string>
+    <string name="qb_guide_right">ডানে %1$s° ঘুরুন</string>
+    <string name="qb_guide_left">বামে %1$s° ঘুরুন</string>
+    <string name="qb_status_idle">আপনার অবস্থান থেকে কিবলার দিক জানতে লোকেশন ও কম্পাসের অনুমতি দিন।</string>
+    <string name="qb_status_nohead">কিবলার দিক হিসাব করা হয়েছে। কম্পাস সেন্সর এখনও হেডিং দেয়নি।</string>
+    <string name="qb_status_noreading">আপনার কিবলার দিক হিসাব করা হয়েছে, কিন্তু কম্পাসের হেডিং আসছে না। ডিভাইসের সেন্সর সাপোর্ট দেখুন।</string>
+    <string name="qb_status_aligned">কিবলা পাওয়া গেছে। আপনার ফোন এখন কাবার দিকে আছে।</string>
+    <string name="qb_status_live">ফোন ঘোরান, যতক্ষণ না সোনালি কাবা উপরের মার্কারের সাথে মেলে। ফোনের কম্পাস ম্যাগনেটিক, তাই সামান্য ফারাক হতে পারে।</string>
+    <string name="qb_sensor_unavailable">অনুপলব্ধ</string>
+    <string name="qb_sensor_noreading">রিডিং নেই</string>
+    <string name="qb_sensor_active">চালু</string>
+    <string name="qb_sensor_waiting">অপেক্ষা করছি…</string>
+    <string name="qb_sensor_off">নিষ্ক্রিয়</string>
+    <string name="qb_acc_nosensor">এই ডিভাইসে ওরিয়েন্টেশন সেন্সর নেই</string>
+    <string name="qb_acc_check">মোশন সেন্সরের অনুমতি দেখুন</string>
+    <string name="qb_acc_absolute">উত্তর-ভিত্তিক হেডিং</string>
+    <string name="qb_acc_waiting">সেন্সরের ডেটার অপেক্ষায়</string>
+    <string name="qb_acc_none">পাওয়া যাচ্ছে না</string>
+    <string name="qb_btn_requesting">অনুমতি চাওয়া হচ্ছে…</string>
+    <string name="qb_btn_refresh">লোকেশন রিফ্রেশ করুন</string>
+    <string name="qb_btn_retry">আবার চেষ্টা করুন</string>
+    <string name="qb_btn_enable">কম্পাস ও লোকেশন চালু করুন</string>
+    <string name="qb_note_saved">লাইভ লোকেশন পাওয়া যায়নি, তাই সংরক্ষিত নামাজের লোকেশন অনুযায়ী কিবলা হিসাব করা হয়েছে।</string>
+    <string name="qb_note_calibrate">ক্যালিব্রেশন টিপ: ফোনটি ধীরে ধীরে ৮-এর আকারে ঘোরান, চুম্বক, ধাতব বস্তু ও চুম্বকীয় ফোন কেস থেকে দূরে থাকুন।</string>
+    <string name="qb_err_location">লোকেশন পাওয়া যায়নি। ফোনের লোকেশন চালু করে আবার চেষ্টা করুন।</string>
+    <string name="qb_acc_low">ক্যালিব্রেশন দরকার</string>
+    <string name="qb_card_n">উ</string>
+    <string name="qb_card_e">পূ</string>
+    <string name="qb_card_s">দ</string>
+    <string name="qb_card_w">প</string>
+    <string name="qb_note_saved_entry">সংরক্ষিত নামাজের লোকেশন অনুযায়ী কিবলা দেখানো হচ্ছে। লাইভ লোকেশনের জন্য বাটনে চাপ দিন।</string>
+    <string-array name="qb_points">
+        <item>উত্তর</item>
+        <item>উত্তর-পূর্ব</item>
+        <item>পূর্ব</item>
+        <item>দক্ষিণ-পূর্ব</item>
+        <item>দক্ষিণ</item>
+        <item>দক্ষিণ-পশ্চিম</item>
+        <item>পশ্চিম</item>
+        <item>উত্তর-পশ্চিম</item>
+    </string-array>
+
+    <!-- Profile page (#profile) -->
+    <string name="title_profile">প্রোফাইল</string>
+    <string name="pf_guest">অতিথি ব্যবহারকারী</string>
+    <string name="pf_guest_sub">বুকমার্ক ও সেটিংস সিঙ্ক করতে সাইন ইন করুন</string>
+    <string name="pf_group_account">অ্যাকাউন্ট</string>
+    <string name="pf_personal">ব্যক্তিগত তথ্য</string>
+    <string name="pf_personal_sub">নাম ও অ্যাকাউন্ট</string>
+    <string name="pf_progress">পাঠের অগ্রগতি</string>
+    <string name="pf_progress_sub">যেখানে থেমেছিলেন সেখান থেকে চালিয়ে যান</string>
+    <string name="pf_bookmarks">সংরক্ষিত বুকমার্ক</string>
+    <string name="pf_bookmarks_sub">আপনার সংরক্ষিত আয়াত ও দোয়া</string>
+    <string name="pf_settings">অ্যাপ সেটিংস</string>
+    <string name="pf_settings_sub">লোকেশন, আযান অ্যালার্ট ও আরও</string>
+    <string name="pf_signin_toast">সাইন-ইন এখনও পাওয়া যায় না</string>
+    <string name="title_mosque">মসজিদ</string>
+    <string name="mq_banner_title">কাছের মসজিদ</string>
+    <string name="mq_banner_sub">আপনার আশেপাশের মসজিদ খুঁজুন</string>
+    <string name="mq_search_hint">মসজিদ খুঁজুন...</string>
+    <string name="mq_search_cd">মসজিদ খুঁজুন</string>
+    <string name="mq_jame">জামে মসজিদ</string>
+    <string name="mq_eidgah">ঈদগাহ</string>
+    <string name="mq_map_ph">ম্যাপ এখানেই দেখাবে। নিচের বাটনে চাপুন বা এলাকার নাম লিখে খুঁজুন।</string>
+    <string name="mq_near">কাছের মসজিদ খুঁজুন</string>
+    <string name="mq_locating">লোকেশন খোঁজা হচ্ছে…</string>
+    <string name="mq_open_maps">গুগল ম্যাপে খুলুন</string>
+    <string name="mq_directions">দিক নির্দেশনা</string>
+    <string name="mq_note">ম্যাপ অ্যাপের ভিতরেই দেখাবে (OpenStreetMap)। শুধু কাছের মসজিদ খুঁজতে লোকেশনের অনুমতি লাগে; নাম বা এলাকা দিয়ে খুঁজতে লাগে না। ডাটা OpenStreetMap থেকে আসে, তাই কিছু মসজিদ তালিকায় না-ও থাকতে পারে।</string>
+    <string name="title_dua">দোয়া</string>
+    <string name="du_banner_title">সব প্রয়োজনের দোয়া</string>
+    <string name="du_banner_sub">প্রতিটি মুহূর্তে আল্লাহর দিকে ফিরুন</string>
+    <string name="du_cat_daily">দৈনন্দিন জীবন</string>
+    <string name="du_cat_protection">সুরক্ষা</string>
+    <string name="du_cat_worship">ইবাদত</string>
+    <string name="du_cat_forgiveness">ক্ষমা</string>
+    <string name="title_duaread">দোয়া</string>
+    <string name="du_prev">‹ আগের দোয়া</string>
+    <string name="du_next">পরের দোয়া ›</string>
+    <string name="du_all">সব দোয়া</string>
+    <string name="du_meaning">অর্থ: </string>
+    <string name="du_bm_saved">বুকমার্ক সংরক্ষিত হয়েছে</string>
+    <string name="du_bm_removed">বুকমার্ক সরানো হয়েছে</string>
+    <!-- Tasbeeh (#tasbeeh) -->
+    <string name="title_tasbeeh">তাসবিহ</string>
+    <string name="ts_taps">ট্যাপ</string>
+    <string name="ts_tap">ট্যাপ</string>
+    <string name="ts_tap_cd">গণনা করতে ট্যাপ করুন</string>
+    <string name="ts_settings_cd">তাসবিহ সেটিংস</string>
+    <string name="ts_msg_begin">আপনার জিকির শুরু করতে ট্যাপ করুন।</string>
+    <string name="ts_msg_going">চালিয়ে যান, আপনি দারুণ করছেন।</string>
+    <string name="ts_goal_done">দৈনিক লক্ষ্য পূর্ণ, মাশাআল্লাহ!</string>
+    <string name="ts_progress">আজকের অগ্রগতি</string>
+    <string name="ts_goal_row">জিকির লক্ষ্য</string>
+    <string name="ts_goal_label">দৈনিক লক্ষ্য:</string>
+    <string name="ts_sheet_title">তাসবিহ সেটিংস</string>
+    <string name="ts_dhikr_title">জিকির</string>
+    <string name="ts_goal_title">দৈনিক লক্ষ্য</string>
+    <string name="ts_reset">গণনা রিসেট করুন</string>
+    <string name="ts_reset_confirm">নিশ্চিত করতে আবার ট্যাপ করুন</string>
+    <string name="ts_done">সম্পন্ন</string>
+    <string-array name="ts_dhikr">
+        <item>সুবহানাল্লাহ</item>
+        <item>আলহামদুলিল্লাহ</item>
+        <item>আল্লাহু আকবার</item>
+        <item>লা ইলাহা ইল্লাল্লাহ</item>
+        <item>আসতাগফিরুল্লাহ</item>
+    </string-array>
+    <!-- ভয়েস সার্চ (HTML vsSheet) -->
+    <string name="vs_title">ভয়েস সার্চ</string>
+    <string name="vs_close">বন্ধ করুন</string>
+    <string name="vs_mic">বলা শুরু বা বন্ধ করুন</string>
+    <string name="vs_go">খুঁজুন</string>
+    <string name="vs_input_ph">অথবা এখানে লিখুন</string>
+    <string name="vs_text_ph">আপনার কথা এখানে দেখা যাবে</string>
+    <string name="vs_idle">মাইকে ট্যাপ করে বলুন</string>
+    <string name="vs_listen">শুনছি… বলুন</string>
+    <string name="vs_search">খোঁজা হচ্ছে…</string>
+    <string name="vs_nosup">এই ডিভাইসে ভয়েস চলে না। নিচে লিখে খুঁজুন।</string>
+    <string name="vs_denied">মাইকের অনুমতি দেওয়া হয়নি। সেটিংসে অনুমতি দিন বা নিচে লিখে খুঁজুন।</string>
+    <string name="vs_nospeech">কিছু শোনা যায়নি। আবার মাইকে ট্যাপ করুন।</string>
+    <string name="vs_audio">মাইক পাওয়া যায়নি।</string>
+    <string name="vs_network">ভয়েসের জন্য ইন্টারনেট লাগবে। নিচে লিখেও খুঁজতে পারেন।</string>
+    <string name="vs_lang">এই ভাষা এই ডিভাইসে সাপোর্ট করে না।</string>
+    <string name="vs_fail">ভয়েস চালু করা যায়নি। নিচে লিখে খুঁজুন।</string>
+    <string name="vs_tip1">আয়াতুল কুরসি</string>
+    <string name="vs_tip2">সূরা ইয়াসীন</string>
+    <string name="vs_tip3">সালাত</string>
+    <string name="vs_tip4">ধৈর্য</string>
+    <!-- Home player: toasts, TalkBack labels, surah title -->
+    <string name="player_surah_fmt">সূরা %1$s</string>
+    <string name="toast_fav_added">পছন্দের তালিকায় যোগ হয়েছে</string>
+    <string name="toast_fav_removed">পছন্দের তালিকা থেকে সরানো হয়েছে</string>
+    <string name="toast_bm_saved">বুকমার্ক সংরক্ষিত হয়েছে</string>
+    <string name="toast_bm_removed">বুকমার্ক সরানো হয়েছে</string>
+    <string name="cd_on">চালু</string>
+    <string name="cd_off">বন্ধ</string>
+    <string name="cd_hp_play">চালান</string>
+    <string name="cd_hp_pause">বিরতি দিন</string>
+    <string name="cd_hp_loading">লোড হচ্ছে</string>
+    <string name="cd_hp_shuffle">শাফল</string>
+    <string name="cd_hp_repeat">রিপিট</string>
+    <string name="cd_hp_favorite">পছন্দের তালিকা</string>
+    <string name="cd_hp_bookmark">বুকমার্ক</string>
+    <string name="cd_hp_speed">গতি</string>
+    <string name="cd_hp_seek">তিলাওয়াতের অবস্থান</string>
+
+    <!-- Privacy & Security page (HTML #about) -->
+    <string name="title_about">গোপনীয়তা ও নিরাপত্তা</string>
+    <string name="ab_g_data">আপনার ডেটা</string>
+    <string name="ab_data_1">বুকমার্ক, সেটিংস, তাসবিহ ও যাকাতের হিসাব শুধু এই ডিভাইসে জমা থাকে। অ্যাপের নিজস্ব কোনো সার্ভার বা অ্যাকাউন্ট নেই।</string>
+    <string name="ab_data_2">নামাজের সময় ও কিবলার হিসাব ডিভাইসেই হয়। আপনার অবস্থান এই হিসাবের জন্য কোথাও পাঠানো হয় না।</string>
+    <string name="ab_g_net">যখন ইন্টারনেটে তথ্য যায়</string>
+    <string name="ab_net_mosque_l">মসজিদ খোঁজা:</string>
+    <string name="ab_net_mosque">আপনার অবস্থানের স্থানাঙ্ক Overpass (OpenStreetMap ডেটা) সার্ভারে যায়। এলাকার নাম লিখে খুঁজলে সেই নাম Nominatim-এ যায়।</string>
+    <string name="ab_net_map_l">মানচিত্র:</string>
+    <string name="ab_net_map">Leaflet লাইব্রেরি cdnjs.cloudflare.com থেকে এবং টাইল tile.openstreetmap.org থেকে লোড হয়।</string>
+    <string name="ab_net_audio_l">কুরআন অডিও:</string>
+    <string name="ab_net_audio">mp3quran.net-এর সার্ভার থেকে স্ট্রিম হয়, রিসাইটারের তালিকাও সেখান থেকে আসে।</string>
+    <string name="ab_net_ip">এসব সার্ভার স্বাভাবিকভাবেই আপনার IP ঠিকানা দেখতে পায়।</string>
+    <string name="ab_g_credit">ক্রেডিট</string>
+    <string name="ab_cr_osm_pre">"মানচিত্রের ডেটা © "</string>
+    <string name="ab_cr_osm_link">OpenStreetMap contributors</string>
+    <string name="ab_cr_osm_post">" (ODbL)।"</string>
+    <string name="ab_cr_leaf_pre">"মানচিত্র লাইব্রেরি: "</string>
+    <string name="ab_cr_leaf_link">Leaflet</string>
+    <string name="ab_cr_leaf_post">" (BSD 2-Clause)।"</string>
+    <string name="ab_cr_audio_pre">"কুরআন অডিও: "</string>
+    <string name="ab_cr_audio_link">mp3quran.net</string>
+    <string name="ab_cr_audio_post">।</string>
+    <string name="ab_g_prayer">নামাজের সময় সম্পর্কে</string>
+    <string name="ab_prayer">নামাজের সময় গাণিতিক হিসাবে নির্ণীত। সতর্কতার জন্য স্থানীয় মসজিদ বা ইসলামিক ফাউন্ডেশনের সময়সূচির সাথে মিলিয়ে নিন; কয়েক মিনিটের পার্থক্য হতে পারে।</string>
+
+    <!-- Zakat page titles -->
+    <string name="title_zakat">যাকাত</string>
+    <string name="title_zakatresult">যাকাতের ফলাফল</string>
+    <string name="title_zakathistory">যাকাতের ইতিহাস</string>
+</resources>
