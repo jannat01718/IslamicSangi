@@ -28,6 +28,16 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
     }
+
+    // Kotlin and Java must target the same JVM bytecode version, otherwise
+    // Gradle refuses the build with "Inconsistent JVM-target compatibility".
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
 }
 dependencies {
     val bom = platform("androidx.compose:compose-bom:2024.10.01")
