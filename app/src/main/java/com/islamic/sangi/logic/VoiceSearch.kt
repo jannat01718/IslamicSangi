@@ -70,7 +70,6 @@ enum class VoiceMode { Idle, Live, Searching, Error }
 class VoiceController(private val ctx: Context, private val onSubmit: (String) -> Unit) {
     var mode by mutableStateOf(VoiceMode.Idle)
         private set
-    @StringRes
     var message by mutableStateOf(R.string.vs_idle)
         private set
     /** What was heard (also what the text field shows). */
